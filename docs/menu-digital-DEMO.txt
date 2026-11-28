@@ -1,0 +1,30 @@
+﻿[NOMBRE DE LA CAFETERÍA] - MENÚ (DEMO, precios ficticios)
+
+
+Bebidas calientes
+Americano 12 oz ......... $40
+Latte 12 oz ............. $55
+Capuchino 12 oz ......... $55
+
+
+Bebidas frías
+Frappé .................. $65
+
+
+Alimentos
+Sándwich jamón y queso .. $70
+
+
+Promociones (ejemplo)
+- Segundo café -20% por la tarde
+- Combo sándwich + café $95
+- Tarjeta de lealtad: el 10º café gratis
+
+
+Notas
+- Precios en MXN. [Agregar: alérgenos, horario, WhatsApp de pedidos].
+- Agregar la leyenda de alérgenos solo según indique el responsable sanitario / etiquetado aplicable (no verificado aquí).
+
+
+Cómo usar el QR
+El archivo QR_demo_menu.png apunta a un enlace de EJEMPLO (https://example.com/menu-DEMO). Para usarlo, publica el menú en [URL REAL DEL NEGOCIO] y genera un nuevo QR con esa dirección. Borrador, no verificado con cliente.
